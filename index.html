@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oi Bonita Make Up</title>
+<meta name="claude:search" content="Site-vitrine da Oi Bonita Make Up, loja de maquiagem e skincare em Chapadão do Sul. Mostra os produtos da loja por categoria — lábios, olhos, pele e skincare — para a cliente escolher e ir buscar na loja física, com endereço, horários e botão de WhatsApp. Visual preto com rosa-choque, letreiro em letra cursiva, como uma vitrine de loja de beleza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,400;0,500;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: vitrine de bairro, calorosa, "oi bonita!" — convite para ir à loja, sem carrinho
+   IDEA: a vitrine iluminada da loja: letreiro neon rosa sobre preto, produtos expostos atrás do vidro
+   PICTURE: letreiro "Oi, Bonita" em neon com um leque de fotos de produtos do Instagram
+   COLOUR and TYPE: preto da marca, rosa-choque do letreiro, rosa-claro de apoio; Pacifico (letreiro) + Poppins
+   LAYOUT: faixa hero escura, vitrine com filtros, como funciona, loja (endereço/horário), rodapé */
+:root{color-scheme:light dark;--bg:light-dark(#fff7fb,#0b0709);--ink:light-dark(#1a0f15,#fbeef4);--mut:light-dark(#6d5462,#c9adbb);--card:light-dark(#fff,#170e13);--line:light-dark(#f2d3e2,#2e1a25);--pink:#ff1f8e;--pink2:light-dark(#d4006e,#ff4fa6);--soft:light-dark(#ffe3f0,#2a1220);--black:#0b0709}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.btn.p{background:var(--pink);color:#fff}.btn.o{border-color:currentColor}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(11,7,9,.92);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #2e1a25}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:Pacifico,cursive;font-size:24px;color:#fff;text-decoration:none;text-shadow:0 0 12px rgba(255,31,142,.8)}
+.brand small{font:italic 800 12px Poppins;letter-spacing:.04em;margin-left:6px;color:var(--pink);text-shadow:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{padding:10px 12px;border-radius:999px;text-decoration:none;font-size:15px;color:#f5d9e7}
+.nav a:hover{background:#2a1220}
+@media(max-width:600px){.nav a{padding:8px 9px;font-size:14px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Oi, Bonita<small>MAKE UP</small></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#como">Como funciona</a>
+      <a href="#loja">A loja</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:radial-gradient(ellipse at 75% 40%,#3a0c25 0%,#0b0709 62%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sign{font-family:Pacifico,cursive;font-size:clamp(56px,9vw,112px);line-height:1.1;color:#fff;text-shadow:0 0 6px #fff,0 0 18px var(--pink),0 0 42px var(--pink);margin:0 0 4px;font-weight:400;animation:flick 6s infinite}
+.sign+.mk{font:italic 800 clamp(22px,3vw,32px) Poppins;letter-spacing:.06em;color:var(--pink);margin:0 0 20px}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.6}95%{opacity:1}96%{opacity:.75}}
+.hero p.lead{font-size:18px;color:#f3d6e4;max-width:34em;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.o{color:#fff}
+.note{margin-top:22px;font-size:14px;color:#d9b3c6;display:flex;gap:8px;align-items:flex-start}
+.note svg{flex:none;margin-top:3px}
+.fan{position:relative;aspect-ratio:1/0.92;max-width:600px;justify-self:center;width:100%}
+.fan img{position:absolute;width:56%;aspect-ratio:1;object-fit:cover;border-radius:18px;border:6px solid #fff;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.fan img:nth-child(1){left:0;top:12%;transform:rotate(-9deg)}
+.fan img:nth-child(2){right:0;top:4%;transform:rotate(7deg)}
+.fan img:nth-child(3){left:22%;top:30%;transform:rotate(-1deg);z-index:2;width:58%}
+.fan .tag{position:absolute;z-index:3;right:4%;bottom:2%;background:var(--pink);color:#fff;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;box-shadow:0 0 24px rgba(255,31,142,.6)}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fan{max-width:440px;order:2}}
+</style>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1 class="sign">Oi, Bonita</h1>
+      <p class="mk">MAKE UP</p>
+      <p class="lead">Maquiagem e skincare no Centro de Chapadão do Sul. Veja aqui o que chegou na loja, escolha seus favoritos e venha buscar pessoalmente — com atendimento especial e aquela paixão por realçar a sua beleza.</p>
+      <div class="cta">
+        <a class="btn p" href="#vitrine">Ver a vitrine</a>
+        <a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Rua+13%2C+279%2C+Centro%2C+Chapad%C3%A3o+do+Sul+-+MS" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <p class="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4fa6" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.5"/></svg>Este site é uma vitrine: não vendemos online. Os produtos são adquiridos na loja física.</p>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="img/labios-marcantes.jpg" alt="">
+      <img src="img/pos-vizzela.jpg" alt="">
+      <img src="img/medicube.jpg" alt="">
+      <span class="tag">Estamos de casa nova!</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.vit h2{margin-bottom:10px}
+.vit .intro{color:var(--mut);max-width:40em;margin:0 0 26px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{font:500 15px Poppins;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(212,0,110,.14)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--soft)}
+.card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .cat{font-size:13px;font-weight:600;color:var(--pink2)}
+.card h3{font-size:19px;font-weight:600}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.card ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.card li{font-size:13px;background:var(--soft);color:var(--ink);padding:3px 10px;border-radius:999px}
+.card a.ask{margin-top:12px;display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;border-radius:999px;border:1.5px solid var(--pink2);color:var(--pink2);text-decoration:none;font-weight:600;font-size:15px}
+.card a.ask:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.disc{margin-top:22px;font-size:14px;color:var(--mut)}
+</style>
+<section class="band vit" id="vitrine">
+  <div class="wrap">
+    <h2>Novidades na vitrine</h2>
+    <p class="intro">Uma seleção do que você encontra na loja. Gostou de algo? Toque em “Reservar pelo WhatsApp” para conferir cores e disponibilidade antes de passar aqui.</p>
+    <div class="filters" role="group" aria-label="Filtrar por categoria" id="filters"></div>
+    <div class="grid" id="grid"></div>
+    <p class="disc">Fotos e informações das publicações da loja no Instagram. Estoque e cores podem variar — confirme pelo WhatsApp.</p>
+  </div>
+</section>
+
+<style>
+.como{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.step{background:var(--card);border-radius:20px;padding:26px;border:1px solid var(--line)}
+.step svg{width:48px;height:48px;margin-bottom:12px}
+.step h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.step p{margin:0;color:var(--mut)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band como" id="como">
+  <div class="wrap">
+    <h2>Como comprar</h2>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#ff1f8e" stroke-width="3" stroke-linecap="round"><rect x="8" y="8" width="32" height="32" rx="8"/><path d="M17 25l5 5 10-11"/></svg>
+        <h3>Escolha na vitrine</h3>
+        <p>Navegue pelas categorias e veja batons, olhos, pele e skincare que estão na loja.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#ff1f8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38l2.5-7A15 15 0 1 1 18 36z"/><path d="M19 20c0 5 4 9 9 9"/></svg>
+        <h3>Reserve pelo WhatsApp</h3>
+        <p>Mande uma mensagem para confirmar cor e disponibilidade. A gente separa para você.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#ff1f8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20l4-10h24l4 10"/><path d="M8 20h32v18H8z"/><path d="M20 38V28h8v10"/></svg>
+        <h3>Venha à loja</h3>
+        <p>Passe na Rua 13, nº 279, no Centro, teste as cores e leve suas escolhas para casa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.loja{background:var(--black);color:#fff}
+.loja .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.loja h2{color:#fff;margin-bottom:12px}
+.loja .lead{color:#e8c6d7;margin:0 0 26px;max-width:34em}
+.info{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.row .ic{width:44px;height:44px;border-radius:12px;background:#2a1220;display:grid;place-items:center}
+.row b{display:block;font-weight:600}
+.row span,.row a{color:#e8c6d7}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:6px 0;border-bottom:1px solid #2e1a25}
+.hours td:last-child{text-align:right;white-space:nowrap}
+.panel{background:linear-gradient(160deg,#2a0b1c,#140910);border:1px solid #3a1528;border-radius:24px;padding:clamp(22px,3vw,34px);box-shadow:0 0 60px rgba(255,31,142,.12)}
+.panel .sign2{font-family:Pacifico,cursive;font-size:clamp(34px,4vw,46px);color:#fff;text-shadow:0 0 14px var(--pink);margin:0 0 4px}
+.panel p{color:#e8c6d7;margin:0 0 20px}
+.panel .cta{flex-direction:column}
+.panel .btn{justify-content:center}
+.panel .btn.o{color:#fff}
+.small{font-size:13px;color:#b88fa3;margin-top:14px}
+@media(max-width:800px){.loja .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band loja" id="loja">
+  <div class="wrap">
+    <div>
+      <h2>Venha nos visitar</h2>
+      <p class="lead">A Oi Bonita Make Up está de endereço novo, com os mesmos produtos e o mesmo carinho no atendimento — agora com ainda mais conforto para você.</p>
+      <div class="info">
+        <div class="row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff4fa6" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><b>Endereço</b><span>Rua 13, nº 279 – Centro<br>Chapadão do Sul – MS</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff4fa6" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><b>Horário (horário de MS)</b>
+            <table class="hours"><tbody>
+              <tr><td>Segunda a sexta</td><td>08h00 – 18h00</td></tr>
+              <tr><td>Sábado</td><td>08h00 – 12h30</td></tr>
+              <tr><td>Domingo</td><td>Fechado</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff4fa6" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></div>
+          <div><b>WhatsApp</b><a href="https://wa.me/556798197280" target="_blank" rel="noopener">(67) 99819-7280</a></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff4fa6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#ff4fa6"/></svg></div>
+          <div><b>Instagram</b><a href="https://www.instagram.com/oibo.nitach/" target="_blank" rel="noopener">@oibo.nitach</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <p class="sign2">Te esperamos!</p>
+      <p>Quer garantir uma cor antes de vir? Chame no WhatsApp que a gente separa para você retirar na loja.</p>
+      <div class="cta">
+        <a class="btn p" href="https://wa.me/556798197280?text=Oi%2C%20Bonita!%20Vi%20a%20vitrine%20no%20site%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Rua+13%2C+279%2C+Centro%2C+Chapad%C3%A3o+do+Sul+-+MS" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+      <p class="small">Pagamento e retirada somente na loja física.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:#000;color:#b88fa3;font-size:14px;padding:26px max(5vw,16px);text-align:center}
+.foot .brand{font-size:22px}
+</style>
+<footer class="foot">
+  <a class="brand" href="#inicio">Oi, Bonita<small>MAKE UP</small></a>
+  <p style="margin:8px 0 0">Rua 13, nº 279 – Centro · Chapadão do Sul – MS · (67) 99819-7280</p>
+</footer>
+
+<script>
+{
+const P=[
+ {img:'medicube',cat:'Skincare',t:'Medicube PDRN Collagen Glow Jelly Serum',d:'Beleza coreana: sérum em gel para uma pele mais firme, radiante e rejuvenescida. Textura leve e de rápida absorção, para uso diário.',tags:['30 ml','Todos os tipos de pele']},
+ {img:'labios-marcantes',cat:'Lábios',t:'Batons líquidos e cremosos',d:'Lábios marcantes para todos os momentos: batons líquidos, cremosos e matte de várias marcas, além de kits labiais.',tags:['Líquidos','Cremosos','Matte']},
+ {img:'glosses-kits',cat:'Lábios',t:'Glosses, lip oils e kits',d:'Brilho e hidratação para os lábios, em glosses, lip oils e kits presenteáveis.',tags:['Gloss','Lip oil','Kits']},
+ {img:'lip-liner',cat:'Lábios',t:'Lip Liner Vizzela',d:'Lápis para lábios para definir do contorno ao preenchimento. Diversas cores.',tags:['Lapiseira labial','Vizzela']},
+ {img:'blush-vizzela',cat:'Pele',t:'Blushes Vizzela',d:'Um toque de cor que transforma o look: Stick Blush cremoso, fácil de aplicar e esfumar, e Beauty Blush com aspecto saudável.',tags:['Stick blush','Beauty Blush']},
+ {img:'blush-catharine',cat:'Pele',t:'Blushes Catharine Hill',d:'Blush Stick, blushes compactos e paleta para realçar a sua beleza.',tags:['Blush stick','Compacto','Paleta']},
+ {img:'pos-vizzela',cat:'Pele',t:'Pós Vizzela',d:'Um pó para cada etapa da make: selar, matificar e iluminar.',tags:['Satin','Eye','Fix HD','Banana','Rose']},
+ {img:'contorno',cat:'Pele',t:'Contorno em bastão',d:'Contorno stick cremoso em diferentes tons, para esculpir o rosto de forma prática.',tags:['3 tons','Bastão']},
+ {img:'mascaras',cat:'Olhos',t:'Máscaras de cílios Vizzela',d:'Olhar poderoso em cada detalhe, com opções de volume, definição e cor — incluindo a linha Panda.',tags:['Volume','Definição','Cor']},
+ {img:'lapiseiras',cat:'Olhos',t:'Lapiseiras para olhos Vizzela',d:'Do básico ao ousado: escolha a sua favorita, à prova d’água.',tags:['Brown','Cat Lovers Tigrado','Ultra Black','Cherry']},
+ {img:'sobrancelhas',cat:'Olhos',t:'Linha Brow Vizzela',d:'Sobrancelhas definidas e naturais: Easy Brow (máscara com cor que preenche e fixa) e Hello Brow (lapiseira de ponta chanfrada).',tags:['Easy Brow','Hello Brow','Cores 01 a 03']}
+];
+const CATS=['Todos','Lábios','Olhos','Pele','Skincare'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=t=>'https://wa.me/556798197280?text='+encodeURIComponent('Oi, Bonita! Vi "'+t+'" no site e quero conferir na loja. Tem disponível?');
+const grid=document.getElementById('grid'),fl=document.getElementById('filters');
+let cur='Todos';try{const s=localStorage.getItem('ob-cat');if(CATS.includes(s))cur=s}catch(e){}
+function render(){
+  fl.innerHTML=CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join('');
+  grid.innerHTML=P.filter(p=>cur==='Todos'||p.cat===cur).map(p=>`<article class="card">
+    <img src="img/${p.img}.jpg" alt="${esc(p.t)}" loading="lazy" width="461" height="461">
+    <div class="b"><span class="cat">${esc(p.cat)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
+    <ul>${p.tags.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+    <a class="ask" href="${wa(p.t)}" target="_blank" rel="noopener">Reservar pelo WhatsApp</a></div></article>`).join('');
+}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;try{localStorage.setItem('ob-cat',cur)}catch(e){}render()});
+render();
+}
+</script>
+</body>
+</html>
